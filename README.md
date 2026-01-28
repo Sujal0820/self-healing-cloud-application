@@ -43,6 +43,15 @@ Client
 
 ---
 
+## Docker Image
+
+The application is available as a public Docker image:
+
+```bash
+docker pull sujal1250/self-healing-cloud-app:latest
+
+```
+
 ## Run Locally (Docker)
 
 ```bash
